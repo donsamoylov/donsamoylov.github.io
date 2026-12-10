@@ -3,3 +3,4 @@ Allow: /
 
 Sitemap: https://donsamoylov.github.io/puntolite/sitemap.xml
 Sitemap: https://donsamoylov.github.io/dubwright/sitemap.xml
+Sitemap: https://donsamoylov.github.io/garmin-widgets/sitemap.xml
